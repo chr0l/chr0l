@@ -111,7 +111,7 @@ Background as a **senior backend engineer**: I have built the kind of systems I 
 <div align="center">
 
 **Open to private audits and security reviews.**
-Reach out via [X](https://x.com/pwvuxsec) or `your-security-email@domain`
+Reach out via [X](https://x.com/pwvuxsec)
 
 <img src="./assets/footer.svg" width="100%" alt=""/>
 
