@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="90" viewBox="0 0 854 90">
+  <defs>
+    <linearGradient id="fg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B0000"/>
+      <stop offset="100%" stop-color="#0D0D0D"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fg)" opacity="0.4" d="M0 30 Q 213 0 427 30 T 854 30 V90 H0 Z">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 30 Q 213 0 427 30 T 854 30 V90 H0 Z;
+              M0 30 Q 213 60 427 30 T 854 30 V90 H0 Z;
+              M0 30 Q 213 0 427 30 T 854 30 V90 H0 Z"/>
+  </path>
+  <path fill="url(#fg)" d="M0 45 Q 213 70 427 45 T 854 45 V90 H0 Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0 45 Q 213 70 427 45 T 854 45 V90 H0 Z;
+              M0 45 Q 213 20 427 45 T 854 45 V90 H0 Z;
+              M0 45 Q 213 70 427 45 T 854 45 V90 H0 Z"/>
+  </path>
+</svg>

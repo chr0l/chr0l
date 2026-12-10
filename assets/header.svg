@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="220" viewBox="0 0 854 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D0D0D"/>
+      <stop offset="100%" stop-color="#8B0000"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1A1A1A"/>
+      <stop offset="100%" stop-color="#B22222"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="854" height="220" fill="url(#bg)"/>
+  <path fill="url(#wave)" opacity="0.35" d="M0 170 Q 213 140 427 170 T 854 170 V220 H0 Z"/>
+  <path fill="#0D0D0D" opacity="0.85" d="M0 190 Q 213 215 427 190 T 854 190 V220 H0 Z"/>
+
+  <text x="427" y="102" text-anchor="middle"
+        font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif"
+        font-size="72" font-weight="800" letter-spacing="6" fill="#E5E5E5">pwvux</text>
+  <text x="427" y="142" text-anchor="middle"
+        font-family="'Fira Code', Consolas, Menlo, monospace"
+        font-size="20" font-weight="600" letter-spacing="8" fill="#D4D4D4">BUG HUNTER</text>
+</svg>
